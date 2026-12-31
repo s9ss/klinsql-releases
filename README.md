@@ -30,8 +30,8 @@ Current release: **[KlinSQL v1.0.3](https://github.com/s9ss/klinsql-releases/rel
 
 | Build | File | SHA-256 |
 | --- | --- | --- |
-| Installer (per user, no admin prompt) | [KlinSQL-Setup-1.0.3.exe](https://github.com/s9ss/klinsql-releases/releases/download/v1.0.3/KlinSQL-Setup-1.0.3.exe) | `33ea807777d9dd63cacc4be06ae4fa48b9f0a517c0847af1c468fa76f78f53fd` ([file](https://github.com/s9ss/klinsql-releases/releases/download/v1.0.3/KlinSQL-Setup-1.0.3.exe.sha256)) |
-| Portable zip | [KlinSQL-1.0.3-win-x64.zip](https://github.com/s9ss/klinsql-releases/releases/download/v1.0.3/KlinSQL-1.0.3-win-x64.zip) | `b4031ea3826ce93c220a94268db49eadced7b9ed5a7d4b7da5b3d4e9df61f95a` ([file](https://github.com/s9ss/klinsql-releases/releases/download/v1.0.3/KlinSQL-1.0.3-win-x64.zip.sha256)) |
+| Installer (per user, no admin prompt) | [KlinSQL-Setup-1.0.3.exe](https://github.com/s9ss/klinsql-releases/releases/download/v1.0.3/KlinSQL-Setup-1.0.3.exe) | `b27c8518cbdbe93727031399f8f4d42e5e7b63c4bdae9d22fc274f345dc314b1` ([file](https://github.com/s9ss/klinsql-releases/releases/download/v1.0.3/KlinSQL-Setup-1.0.3.exe.sha256)) |
+| Portable zip | [KlinSQL-1.0.3-win-x64.zip](https://github.com/s9ss/klinsql-releases/releases/download/v1.0.3/KlinSQL-1.0.3-win-x64.zip) | `3dea428ca49b28596895c4f2616351e0bb6dfd830e407f5cc81acd40492b4365` ([file](https://github.com/s9ss/klinsql-releases/releases/download/v1.0.3/KlinSQL-1.0.3-win-x64.zip.sha256)) |
 
 Combined checksums: [`KlinSQL-1.0.3.sha256`](https://github.com/s9ss/klinsql-releases/releases/download/v1.0.3/KlinSQL-1.0.3.sha256)
 
