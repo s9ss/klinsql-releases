@@ -58,3 +58,5 @@ KlinSQL is **free to use**, including for personal, educational, classroom and c
 You may download, install and use the official, unmodified builds. You may not modify, reverse engineer, rebrand or redistribute KlinSQL, including unmodified copies on download sites, without written permission.
 
 **No warranty.** The software is provided as is, without warranty of any kind. See [LICENSE](LICENSE) for the full terms.
+
+Privacy: see [PRIVACY.md](PRIVACY.md). KlinSQL has no account and no telemetry; it connects only to the databases you choose.
