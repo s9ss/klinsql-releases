@@ -1,7 +1,7 @@
 # KlinSQL Privacy Notice
 
 Last updated: 31 December 2026
-Applies to: KlinSQL for Windows, version 1.0.2, and the KlinSQL downloads repository.
+Applies to: KlinSQL for Windows, version 1.0.3, and the KlinSQL downloads repository.
 
 KlinSQL is provided by its developer, s9ss (the copyright holder named in the LICENSE file), in Saudi Arabia. Contact: klinsql@proton.me.
 
@@ -13,9 +13,10 @@ KlinSQL does not require an account. It contains no advertising, analytics, usag
 
 KlinSQL stores its profile in `%APPDATA%\KlinSQL`, shared by the installed and portable versions.
 
-- `klinsql.json` contains saved connections (name, database type, host, port, database name, username, SQLite file path and SSL setting), saved passwords, up to 200 recent queries and their error messages, up to 200 saved queries, and settings such as safe mode, row limit and window size.
+- The local profile holds saved connections (name, database type, host, port, database name, username, SQLite file path and SSL setting), saved passwords, up to 200 recent queries and their error messages, up to 200 saved queries, and settings such as safe mode, row limit and window size.
 - The app's built-in browser storage keeps your theme, open query tabs and their text, and the last selected connection. The runtime also creates local caches in the same profile folder.
-- Only the passwords are encrypted by KlinSQL, using Windows encryption when it is available. If encryption is unavailable, passwords are stored as plain text and the app warns you. Your profile and query history are otherwise not encrypted, so do not put secrets in SQL queries.
+- Saved passwords are encrypted with Windows encryption when it is available. If encryption is unavailable, passwords are not written to disk and are requested at connect time.
+- Connection details, saved queries and history are encrypted at rest. If encryption is unavailable, those records stay in memory for the session and are not written as plaintext.
 - Your SQLite databases stay in the files you choose. CSV exports and copied data go where you save or paste them. If you copied data to the clipboard, Windows or other software you use may keep or sync it.
 
 Data remains until you delete it. You can delete saved connections and saved queries or clear query history in the app. Uninstalling KlinSQL does **not** delete the profile. To remove the profile, close KlinSQL and delete `%APPDATA%\KlinSQL`, after backing up anything you need, including any database file you saved there. SQLite files stored elsewhere and exported CSV files must be deleted separately.
@@ -24,7 +25,7 @@ Data remains until you delete it. You can delete saved connections and saved que
 
 KlinSQL connects directly to the PostgreSQL or MySQL databases you choose and sends them the credentials, SQL statements and data needed to perform your actions. Those databases may be on your computer or on another server. Your database server receives your IP address and basic client identification (the KlinSQL or driver name and, for MySQL, the driver version). The server's operator, not KlinSQL, controls what it stores and logs. DNS and proxy settings on your computer may also be used to reach that server.
 
-Remote connections encrypt traffic only if you enable SSL. In version 1.0.2, the SSL option does not verify the server's certificate. SQLite works entirely with local files, unless you store those files in a synced or networked location.
+Remote connections encrypt traffic only if you enable SSL. When SSL is on, KlinSQL verifies the server certificate by default. You can supply a CA certificate file, or turn on the explicitly labelled insecure option that allows a self-signed or unverified certificate. SQLite works entirely with local files, unless you store those files in a synced or networked location.
 
 ## Downloads, email and public feedback
 
