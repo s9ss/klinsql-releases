@@ -3,7 +3,8 @@ KlinSQL Proprietary Freeware License
 Copyright (c) 2026 Saud Al-Mutairi. All rights reserved.
 
 This software and its accompanying files, binaries, artwork, text and
-documentation ("KlinSQL" or "the Software") are proprietary. They are
+documentation ("KlinSQL" or "the Software"), excluding the third-party
+components described in section 7, are proprietary. The Software is
 licensed, not sold.
 
 1. Grant of use
@@ -41,16 +42,84 @@ licensed, not sold.
 
 4. No warranty
 
-   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
-   SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS
+   PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE, TITLE AND NONINFRINGEMENT. NO WARRANTY IS
+   GIVEN THAT THE SOFTWARE WILL BE UNINTERRUPTED, ERROR-FREE OR SECURE.
+   THE COPYRIGHT HOLDER DOES NOT PROMISE SUPPORT, MAINTENANCE OR UPDATES.
 
-5. Permission requests
+5. Limitation of liability
 
-   For permission to redistribute the Software or for any other use not
-   granted above, contact the copyright holder through the GitHub
-   repository: https://github.com/s9ss/klinsql-releases
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER
+   SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL
+   OR PUNITIVE DAMAGES, OR FOR LOSS OF DATA, PROFITS, BUSINESS OR GOODWILL,
+   ARISING FROM OR RELATING TO THE SOFTWARE OR ITS USE, WHETHER IN
+   CONTRACT, TORT OR OTHERWISE.
+
+   THIS SECTION AND SECTION 4 DO NOT EXCLUDE OR LIMIT LIABILITY FOR FRAUD
+   OR GROSS FAULT, LIABILITY FOR HARMFUL ACTS (TORT), OR ANY OTHER
+   LIABILITY THAT CANNOT BE EXCLUDED OR LIMITED UNDER APPLICABLE LAW,
+   INCLUDING MANDATORY CONSUMER AND DATA PROTECTION RIGHTS.
+
+6. Your responsibilities
+
+   Use the Software only with databases you are authorized to access.
+   Back up your databases before changing them. Safe mode is an aid only:
+   it does not replace a backup or database permissions, and it may not
+   detect every statement that changes data. You are responsible for any
+   database you connect to and for any files you export.
+
+7. Third-party components
+
+   The Software includes Electron, Chromium and other third-party
+   components licensed under their own terms, including open-source
+   licenses. Those components remain the property of their respective
+   owners and are provided under their own licenses, as set out in
+   THIRD_PARTY_NOTICES, LICENSES.chromium.html and the license files
+   included with the Software. Nothing in this license restricts rights
+   granted to you under those third-party licenses, including any right to
+   copy, modify or redistribute those components under their own terms.
+   If there is a conflict about a third-party component, that component's
+   license controls.
+
+8. Trademarks and price
+
+   No right is granted to use the KlinSQL name or logo except to identify
+   the Software truthfully. Other product names belong to their respective
+   owners. KlinSQL is currently provided free of charge. Any future paid
+   version will be offered under separate terms presented before purchase.
+
+9. Privacy and changes
+
+   Personal data is handled as described in the KlinSQL Privacy Notice:
+   https://github.com/s9ss/klinsql-releases/blob/main/PRIVACY.md
+
+   Revised terms may apply to future versions. Revised terms will not
+   retroactively change the terms of a version you already downloaded,
+   unless you accept the revised terms or the law requires otherwise.
+
+10. Termination
+
+   You may stop using the Software at any time. If you materially breach
+   this license, the copyright holder may terminate your right to use the
+   Software by notice to the extent permitted by law. Termination does not
+   affect third-party licenses, and you retain ownership of your own data.
+
+11. Governing law and disputes
+
+   This license is governed by the laws of the Kingdom of Saudi Arabia.
+   Before starting formal proceedings, the parties should try to resolve
+   the dispute by contacting each other at klinsql@proton.me. Subject to
+   mandatory law, the competent courts of Riyadh, Kingdom of Saudi Arabia,
+   shall have jurisdiction. Consumers retain the protection of any
+   mandatory law and any right to bring proceedings in their local courts
+   that applicable law does not allow this license to exclude.
+
+12. General and contact
+
+   If any provision is unenforceable, the remaining provisions continue to
+   apply.
+
+   For permissions to redistribute or for any other use not granted above,
+   contact: klinsql@proton.me

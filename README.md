@@ -59,4 +59,6 @@ You may download, install and use the official, unmodified builds. You may not m
 
 **No warranty.** The software is provided as is, without warranty of any kind. See [LICENSE](LICENSE) for the full terms.
 
+Legal terms and third-party components: [LICENSE](LICENSE) | [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)
+
 Privacy: see [PRIVACY.md](PRIVACY.md). KlinSQL has no account and no telemetry; it connects only to the databases you choose.
